@@ -45,7 +45,7 @@ export default function InquirySection({ defaultProduct = "" }: { defaultProduct
                 </div>
                 <h3 className="mb-4 text-3xl md:text-4xl font-bold">Partner with Azure Pharma</h3>
                 <p className="mb-8 leading-relaxed text-slate-300">
-                 Looking to collaborate on pharmaceutical distribution, institutional procurement, technology transfer, or contract manufacturing? Connect with our team to explore business opportunities and build lasting partnerships.
+                  Looking to collaborate on pharmaceutical distribution, institutional procurement, technology transfer, or contract manufacturing? Connect with our team to explore business opportunities and build lasting partnerships.
                 </p>
                 <div className="space-y-6">
                   <div className="flex items-start gap-3.5">
@@ -68,7 +68,7 @@ export default function InquirySection({ defaultProduct = "" }: { defaultProduct
                     <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-white/10 text-blue-200"><AtSign size={20} /></span>
                     <div>
                       <h5 className="text-sm font-bold">Official Email:</h5>
-                      <a href="mailto:info@azurepharma.in" className="mt-0.5 block text-sm text-blue-200 hover:underline">info@azurepharma.in</a>
+                      <a href="mailto:reachus@azurepharma.in" className="mt-0.5 block text-sm text-blue-200 hover:underline">reachus@azurepharma.in</a>
                     </div>
                   </div>
                 </div>
@@ -85,7 +85,7 @@ export default function InquirySection({ defaultProduct = "" }: { defaultProduct
                 {/* <span className="text-[11px] font-bold uppercase tracking-wider text-accent">RFQ &amp; Distribution Form</span> */}
                 <h4 className="mt-1 text-2xl font-semibold text-slate-900">Submit an Institutional Inquiry</h4>
                 <p className="mt-1 text-sm text-slate-500">
-                 Connect with our team for pharmaceutical procurement, institutional supplies, distribution partnerships, and bulk formulation requirements.
+                  Connect with our team for pharmaceutical procurement, institutional supplies, distribution partnerships, and bulk formulation requirements.
                 </p>
               </div>
               <form className="space-y-4" onSubmit={onSubmit}>
@@ -96,13 +96,13 @@ export default function InquirySection({ defaultProduct = "" }: { defaultProduct
                     <label className={labelCls} htmlFor="inq-name">Contact Person *</label>
                     <input id="inq-name" name="name" type="text" required placeholder="Dr. / Mr. / Ms. Full Name" className={inputCls} />
                   </div>
-                 <div className="flex flex-col gap-1.5">
+                  <div className="flex flex-col gap-1.5">
                     <label className={labelCls} htmlFor="inq-email">Business Email *</label>
                     <input id="inq-email" name="email" type="email" required placeholder="name@company.com" className={inputCls} />
                   </div>
                 </div>
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                  
+
                   <div className="flex flex-col gap-1.5">
                     <label className={labelCls} htmlFor="inq-phone">Phone / WhatsApp *</label>
                     <input id="inq-phone" name="phone" type="tel" required placeholder="+91 98765 43210" className={inputCls} />
@@ -115,11 +115,11 @@ export default function InquirySection({ defaultProduct = "" }: { defaultProduct
                       <option value="BoneVita">BoneVita Comprehensive Matrix</option>
                       <option value="Vitamax Women">Vitamax Women (40+ Active)</option>
                       <option value="Vitamax Men">Vitamax Men (40+ Vitality)</option>
-         
+
                     </select>
                   </div>
                 </div>
-               
+
                 <div className="flex flex-col gap-1.5">
                   <label className={labelCls} htmlFor="inq-message">Message &amp; Requirements *</label>
                   <textarea
@@ -133,7 +133,7 @@ export default function InquirySection({ defaultProduct = "" }: { defaultProduct
                 </div>
                 <div className="flex flex-col items-center justify-between gap-4 pt-2 sm:flex-row">
                   <span className="text-xs text-slate-500">
-                   By submitting this form, you agree to our Privacy Policy and consent to being contacted regarding your inquiry
+                    By submitting this form, you agree to our Privacy Policy and consent to being contacted regarding your inquiry
                   </span>
                   <button
                     type="submit"
@@ -146,9 +146,8 @@ export default function InquirySection({ defaultProduct = "" }: { defaultProduct
                 {(status.type === "success" || status.type === "error") && (
                   <p
                     role="status"
-                    className={`flex items-start gap-2 rounded-lg p-3 text-sm ${
-                      status.type === "success" ? "bg-emerald-50 text-emerald-700" : "bg-red-50 text-red-700"
-                    }`}
+                    className={`flex items-start gap-2 rounded-lg p-3 text-sm ${status.type === "success" ? "bg-emerald-50 text-emerald-700" : "bg-red-50 text-red-700"
+                      }`}
                   >
                     {status.type === "success" ? <CheckCircle2 size={18} className="shrink-0" /> : <AlertCircle size={18} className="shrink-0" />}
                     {status.msg}

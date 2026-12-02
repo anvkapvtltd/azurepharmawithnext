@@ -134,11 +134,11 @@ export default function AboutPage() {
             <h2 className="mt-3 text-2xl font-bold text-slate-900 md:text-4xl">A Legacy of Healthcare Leadership & Institutional Trust</h2>
             <div className="mt-6 space-y-4 leading-relaxed text-slate-600 ">
               <p>
-               Azure Drugs & Pharmaceuticals is part of an Indian diversified business group with an established presence in hospitals and healthcare services. Our foundation is built on a broader understanding of healthcare needs, supported by institutional experience and a commitment to pharmaceutical excellence. 
+                Azure Drugs & Pharmaceuticals is part of an Indian diversified business group with an established presence in hospitals and healthcare services. Our foundation is built on a broader understanding of healthcare needs, supported by institutional experience and a commitment to pharmaceutical excellence.
 
               </p>
               <p>
-               With a focus on pharmaceutical manufacturing, marketing, and institutional business, we aim to bridge the gap between evolving healthcare requirements and reliable pharmaceutical solutions. 
+                With a focus on pharmaceutical manufacturing, marketing, and institutional business, we aim to bridge the gap between evolving healthcare requirements and reliable pharmaceutical solutions.
 
               </p>
               <p>
@@ -146,11 +146,11 @@ export default function AboutPage() {
 
               </p>
               <p>
-               Driven by our commitment to quality, efficacy, safety, and responsible business practices, we continue to strengthen our capabilities and contribute to the evolving pharmaceutical and healthcare landscape.
+                Driven by our commitment to quality, efficacy, safety, and responsible business practices, we continue to strengthen our capabilities and contribute to the evolving pharmaceutical and healthcare landscape.
 
               </p>
             </div>
-      
+
           </div>
 
           <div className="space-y-6 lg:col-span-5">
@@ -280,11 +280,11 @@ export default function AboutPage() {
               <Eyebrow className="text-emerald-600">QUALITY ASSURANCE & ANALYTICAL TESTING</Eyebrow>
               <h3 className="mt-2 text-2xl font-bold text-slate-900">Integrated Quality Control & Stability Testing</h3>
               <p className="mt-3 leading-relaxed text-slate-600">
-               Quality is central to every stage of pharmaceutical manufacturing and product evaluation. Our quality-focused approach emphasizes analytical testing, dissolution assessment, and stability studies to support product quality, consistency, and compliance with applicable pharmaceutical standards.
+                Quality is central to every stage of pharmaceutical manufacturing and product evaluation. Our quality-focused approach emphasizes analytical testing, dissolution assessment, and stability studies to support product quality, consistency, and compliance with applicable pharmaceutical standards.
 
               </p>
               <p className="mt-3 leading-relaxed text-slate-600">
-              Our testing framework includes analytical techniques such as High-Performance Liquid Chromatography (HPLC), dissolution testing, and stability studies designed to evaluate product performance under defined environmental conditions. 
+                Our testing framework includes analytical techniques such as High-Performance Liquid Chromatography (HPLC), dissolution testing, and stability studies designed to evaluate product performance under defined environmental conditions.
               </p>
               <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-4">
                 {[["Zone IVb", "Stability Testing", "text-brand"], ["HPLC", "Analytical Precision", "text-brand"], ["100%", "Product Performance", "text-brand"], ["eCTD", "Electronic Dossier Format", "text-accent"]].map(([v, l, c]) => (
@@ -335,7 +335,7 @@ export default function AboutPage() {
               </div>
               <div className="mt-6 flex flex-wrap justify-between gap-2 border-t border-slate-100 pt-4 text-xs">
                 <span className="text-slate-500">Export Technical Inquiries:</span>
-                <a href="mailto:info@azurepharma.in" className="font-semibold text-brand hover:underline">info@azurepharma.in</a>
+                <a href="mailto:reachus@azurepharma.in" className="font-semibold text-brand hover:underline">reachus@azurepharma.in</a>
               </div>
             </div>
 
@@ -402,7 +402,7 @@ export default function AboutPage() {
               </span>
               <h2 className="mt-5 text-3xl font-bold leading-tight md:text-5xl">{"Let's Build Better Healthcare Partnerships"}</h2>
               <p className="mt-5 max-w-xl md:leading-relaxed text-slate-300">
-                Whether you are a pharmaceutical company seeking manufacturing partnerships, an international distributor exploring market opportunities, a hospital looking for reliable pharmaceutical supplies, or a business partner interested in product licensing and technology transfer, Azure Drugs & Pharmaceuticals is ready to explore opportunities with you. 
+                Whether you are a pharmaceutical company seeking manufacturing partnerships, an international distributor exploring market opportunities, a hospital looking for reliable pharmaceutical supplies, or a business partner interested in product licensing and technology transfer, Azure Drugs & Pharmaceuticals is ready to explore opportunities with you.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link href="/#contact" className="inline-flex items-center gap-2 rounded-lg bg-brand px-5 py-3 text-sm font-semibold text-white hover:bg-blue-700">
@@ -419,10 +419,10 @@ export default function AboutPage() {
               <ul className="mt-5 space-y-4 text-sm">
                 <li className="flex gap-3"><MapPin size={17} className="mt-0.5 shrink-0 text-brand" /><div><p className="font-semibold">Registered Office &amp; HQ:</p><p className="text-slate-500">Plot No. 231, Phase IV, Udyog Vihar, Gurugram, Haryana - 122015, India</p></div></li>
                 <li className="flex gap-3"><Phone size={17} className="mt-0.5 shrink-0 text-brand" /><div><p className="font-semibold">Institutional Hotline:</p><a href="tel:+918375001001" className="text-brand hover:underline">+91 8375001001</a></div></li>
-                <li className="flex gap-3"><Mail size={17} className="mt-0.5 shrink-0 text-brand" /><div><p className="font-semibold">Corporate Email:</p><a href="mailto:info@azurepharma.in" className="text-brand hover:underline">info@azurepharma.in</a></div></li>
+                <li className="flex gap-3"><Mail size={17} className="mt-0.5 shrink-0 text-brand" /><div><p className="font-semibold">Corporate Email:</p><a href="mailto:reachus@azurepharma.in" className="text-brand hover:underline">reachus@azurepharma.in</a></div></li>
                 <li className="flex gap-3"><Clock size={17} className="mt-0.5 shrink-0 text-brand" /><div><p className="font-semibold">Operating Hours:</p><p className="text-slate-500">Monday – Saturday: 9:00 AM – 6:00 PM IST</p></div></li>
               </ul>
-              <a href="mailto:info@azurepharma.in?subject=Corporate%20Brochure%20Request" className="mt-6 flex items-center justify-center gap-2 rounded-lg border border-slate-200 py-3 text-sm font-semibold text-slate-800 hover:bg-slate-50">
+              <a href="mailto:reachus@azurepharma.in?subject=Corporate%20Brochure%20Request" className="mt-6 flex items-center justify-center gap-2 rounded-lg border border-slate-200 py-3 text-sm font-semibold text-slate-800 hover:bg-slate-50">
                 <Download size={16} /> Request Corporate Brochure (PDF)
               </a>
             </div>

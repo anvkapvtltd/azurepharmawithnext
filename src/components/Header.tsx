@@ -41,13 +41,13 @@ export default function Header() {
             <a href="tel:+918375001001" className="flex items-center gap-1.5 hover:text-blue-200">
               <Phone size={13} /> +91 8375001001
             </a>
-            <a href="mailto:info@azurepharma.in" className="hidden sm:flex items-center gap-1.5 hover:text-blue-200">
-              <Mail size={13} /> info@azurepharma.in
+            <a href="mailto:reachus@azurepharma.in" className="hidden sm:flex items-center gap-1.5 hover:text-blue-200">
+              <Mail size={13} /> reachus@azurepharma.in
             </a>
           </div>
         </div>
       </div>
-      
+
       <div className="bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
         <div className="mx-auto max-w-[90%] px-4 h-20 flex items-center justify-between">
           <Link href="/">
@@ -128,9 +128,8 @@ export default function Header() {
                       href={n.href}
                       onClick={() => setOpen(false)}
                       aria-current={active ? "page" : undefined}
-                      className={`group flex items-center justify-between rounded-xl px-4 py-3.5 text-[15px] font-medium transition-colors ${
-                        active ? "bg-blue-50 text-brand font-semibold" : "text-slate-700 hover:bg-slate-50 hover:text-brand"
-                      }`}
+                      className={`group flex items-center justify-between rounded-xl px-4 py-3.5 text-[15px] font-medium transition-colors ${active ? "bg-blue-50 text-brand font-semibold" : "text-slate-700 hover:bg-slate-50 hover:text-brand"
+                        }`}
                     >
                       <span className="flex items-center gap-3">
                         <span className={`h-1.5 w-1.5 rounded-full ${active ? "bg-accent" : "bg-slate-300 group-hover:bg-brand"}`} />
@@ -154,9 +153,9 @@ export default function Header() {
                 <span className="grid h-8 w-8 place-items-center rounded-full bg-blue-100 text-brand"><Phone size={14} /></span>
                 +91 8375001001
               </a>
-              <a href="mailto:info@azurepharma.in" className="flex items-center gap-2.5 hover:text-brand">
+              <a href="mailto:reachus@azurepharma.in" className="flex items-center gap-2.5 hover:text-brand">
                 <span className="grid h-8 w-8 place-items-center rounded-full bg-blue-100 text-brand"><Mail size={14} /></span>
-                info@azurepharma.in
+                reachus@azurepharma.in
               </a>
             </div>
             <div className="mt-4 grid grid-cols-2 gap-2.5">

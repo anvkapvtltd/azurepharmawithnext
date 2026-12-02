@@ -17,7 +17,7 @@ const MAP_Q = encodeURIComponent("Plot No. 231, Phase IV, Udyog Vihar, Gurugram,
 const cards = [
   { icon: Phone, title: "Call Us", lines: ["+91 8375001001"], href: "tel:+918375001001", cta: "Call Now", c: "bg-blue-50 text-brand" },
   { icon: MessageCircle, title: "WhatsApp", lines: ["+91 8375001001"], href: "https://wa.me/918375001001", cta: "Chat on WhatsApp", c: "bg-emerald-50 text-emerald-600" },
-  { icon: Mail, title: "Email Us", lines: ["info@azurepharma.in"], href: "mailto:info@azurepharma.in", cta: "Send Email", c: "bg-indigo-50 text-indigo-600" },
+  { icon: Mail, title: "Email Us", lines: ["reachus@azurepharma.in"], href: "mailto:reachus@azurepharma.in", cta: "Send Email", c: "bg-indigo-50 text-indigo-600" },
   { icon: Clock, title: "Working Hours", lines: ["Mon – Sat: 9:00 AM – 6:00 PM", "Sunday: Closed"], c: "bg-red-50 text-accent" },
 ];
 
@@ -95,7 +95,7 @@ export default function ContactPage() {
               <ul className="mt-6 space-y-5 text-sm">
                 <li className="flex gap-3"><span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-white/10 text-blue-200"><MapPin size={18} /></span><div><p className="font-semibold">Address</p><p className="mt-0.5 text-slate-300">{ADDRESS}</p></div></li>
                 <li className="flex gap-3"><span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-white/10 text-blue-200"><Phone size={18} /></span><div><p className="font-semibold">Telephone</p><a href="tel:+918375001001" className="mt-0.5 block text-blue-200 hover:underline">+91 8375001001</a></div></li>
-                <li className="flex gap-3"><span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-white/10 text-blue-200"><Mail size={18} /></span><div><p className="font-semibold">Email</p><a href="mailto:info@azurepharma.in" className="mt-0.5 block text-blue-200 hover:underline">info@azurepharma.in</a></div></li>
+                <li className="flex gap-3"><span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-white/10 text-blue-200"><Mail size={18} /></span><div><p className="font-semibold">Email</p><a href="mailto:reachus@azurepharma.in" className="mt-0.5 block text-blue-200 hover:underline">reachus@azurepharma.in</a></div></li>
                 <li className="flex gap-3"><span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-white/10 text-blue-200"><Clock size={18} /></span><div><p className="font-semibold">Office Hours</p><p className="mt-0.5 text-slate-300">Monday – Saturday: 9:00 AM – 6:00 PM IST</p></div></li>
               </ul>
               <div className="mt-6 flex items-center gap-2 border-t border-white/15 pt-5 text-xs text-slate-300">
